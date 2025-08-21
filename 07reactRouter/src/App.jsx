@@ -1,11 +1,9 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
-import Header from './components/header/header'
-import Footer from './components/footer/footer'
-import Home from './components/Home/home'
-
+import Header from './components/Header/header'
+import {Link,NavLink} from "react-router-dom"
+import Home from './components/Home/Home'
+import Footer from './components/Footer/Footer'
 
 
 function App() {
@@ -13,6 +11,9 @@ function App() {
 
   return (
     <>
+      <Header/>
+      <Home/>
+      <Footer/>
     </>
   )
 }
